@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Fairway Breeze - Golf's Easiest Ride</title>
+    <style>
+        /* CSS for an Enthusiastic, Welcoming, Relaxed Vibe */
+        :root {
+            --smooth-green: #70A67E; /* Soft, inviting green */
+            --deep-teal-accent: #3F7249; /* Rich, grounding accent color */
+            --sun-yellow-pop: #FFC300; /* Energetic pop color */
+            --light-linen: #F9F4EE; /* Warm, welcoming off-white/linen */
+            --text-color-soft: #505050; /* Gentle dark gray text */
+            --header-font: 'Playfair Display', serif; /* Elegant, relaxed font */
+            --body-font: 'Lato', sans-serif; /* Friendly, readable font */
+        }
+
+        body {
+            font-family: var(--body-font);
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-linen);
+            color: var(--text-color-soft);
+            line-height: 1.8; /* Increased line-height for easier reading */
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--deep-teal-accent);
+            color: var(--light-linen);
+            padding: 25px 5%;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        header h1 {
+            margin: 0;
+            font-family: var(--header-font);
+            font-size: 2.8em;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            margin-top: 5px;
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        /* Sections */
+        .section {
+            padding: 80px 5%;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-family: var(--header-font);
+            font-size: 2.5em;
+            color: var(--deep-teal-accent);
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        /* Underline effect for 'umphhh' */
+        .section h2::after {
+            content: '—';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: var(--sun-yellow-pop);
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+
+
+        /* Hero Section */
+        #hero {
+            background: linear-gradient(160deg, var(--smooth-green) 0%, var(--deep-teal-accent) 100%);
+            color: white;
+            padding: 120px 5%;
+            border-bottom-left-radius: 50px; /* Soft, welcoming curve */
+            border-bottom-right-radius: 50px;
+        }
+
+        #hero h2 {
+            font-size: 4em;
+            color: white;
+            margin-bottom: 15px;
+            line-height: 1.1;
+        }
+
+        #hero h3 {
+            font-size: 2em;
+            color: var(--sun-yellow-pop);
+            margin: 25px 0;
+            padding: 15px 30px;
+            background-color: rgba(0, 0, 0, 0.3);
+            display: inline-block;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        #hero p {
+            font-size: 1.4em;
+            max-width: 900px;
+            margin: 0 auto 50px;
+            opacity: 0.95;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+        }
+
+        /* CTA Button (The 'Umphhh' Button) */
+        .cta-button {
+            background-color: var(--sun-yellow-pop);
+            color: var(--deep-teal-accent);
+            padding: 20px 50px;
+            text-decoration: none;
+            font-size: 1.4em;
+            font-weight: 900; /* Extra bold */
+            border-radius: 100px; /* Fully rounded pill shape */
+            transition: all 0.3s ease;
+            display: inline-block;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+            border: 3px solid white;
+            letter-spacing: 1px;
+        }
+
+        .cta-button:hover {
+            background-color: white;
+            color: var(--smooth-green);
+            transform: scale(1.05) translateY(-2px); /* Lift and grow */
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        /* Features Section Styling */
+        #features {
+            background-color: var(--light-linen);
+            padding-bottom: 40px;
+        }
+
+        .features-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .feature-item {
+            background-color: white;
+            border-radius: 15px; /* Softer corners */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            padding: 35px;
+            margin: 20px;
+            width: 280px;
+            text-align: left;
+            border-top: 5px solid var(--smooth-green); /* Visual accent */
+        }
+        
+        .feature-item h3 {
+            color: var(--deep-teal-accent);
+            margin-top: 5px;
+            font-size: 1.6em;
+            font-family: var(--header-font);
+        }
+
+        /* Value & Accessibility Section */
+        #value-proposition {
+            background-color: #E6F0E4; /* Very light, gentle green wash */
+        }
+        
+        .comfort-point {
+            max-width: 900px;
+            margin: 20px auto 0;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .comfort-text {
+            width: 45%;
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .comfort-text h4 {
+            color: var(--smooth-green);
+            font-size: 1.3em;
+            border-bottom: 2px solid var(--sun-yellow-pop);
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+
+        /* Contact/Footer */
+        footer {
+            background-color: var(--deep-teal-accent);
+            color: var(--light-linen);
+            padding: 40px 5%;
+            text-align: center;
+            font-size: 1em;
+        }
+
+        footer a {
+            color: var(--sun-yellow-pop);
+            text-decoration: none;
+            margin: 0 20px;
+            transition: color 0.3s;
+        }
+
+        footer a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            #hero h2 {
+                font-size: 3em;
+            }
+            .features-grid {
+                flex-direction: column;
+                align-items: center;
+            }
+            .feature-item {
+                width: 80%;
+            }
+            .comfort-text {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>The Fairway Breeze</h1>
+        <p>Your Personal, Relaxed Golfing Companion</p>
+    </header>
+
+    <section id="hero" class="section">
+        <h2>Unforgettable Golf Starts Here.</h2>
+        <p>Step onto the course feeling refreshed and ready! The Fairway Breeze is the revolutionary way to enjoy 18 holes, combining effortless transportation with game-changing technology. **No fuss, just fun.**</p>
+        
+        <h3>Get Yours Today: $1,799.99</h3>
+        
+        <a href="#contact" class="cta-button">Grab The Breeze Now!</a>
+    </section>
+
+    <section id="features" class="section">
+        <h2>Smart Play, Simplified Ride</h2>
+        <div class="features-grid">
+            
+            <div class="feature-item">
+                <h3>Eyes On The Pin</h3>
+                <p>Forget fumbling with separate devices. Our built-in rangefinder is always on, providing the precise distance you need, right when you need it.</p>
+            </div>
+
+            <div class="feature-item">
+                <h3>Instant Boost</h3>
+                <p>A little tap on the shoulder from your scooter! Get friendly, real-time feedback on your shot and swing, helping you improve without the pressure.</p>
+            </div>
+
+            <div class="feature-item">
+                <h3>Total Comfort Cruise</h3>
+                <p>Designed for easy, stable riding. It holds your bag beautifully, letting you glide smoothly between holes, saving your energy for the perfect drive.</p>
+            </div>
+            
+        </div>
+    </section>
+
+    <section id="value-proposition" class="section">
+        <h2>Golf Should Feel This Good.</h2>
+        <div class="comfort-point">
+            
+            <div class="comfort-text">
+                <h4>Goodbye, Cart Stress!</h4>
+                <p>Stop worrying about those never-ending rental fees. The Breeze is a one-time investment that pays for itself in savings and pure golfing joy. Play more, pay less!</p>
+            </div>
+            
+            <div class="comfort-text">
+                <h4>Your Pace, Your Peace</h4>
+                <p>Whether you need a little help getting around the course or just want the freedom to zip from shot to shot, this scooter is built for your personal comfort and accessibility.</p>
+            </div>
+
+            <div class="comfort-text">
+                <h4>Simplify Your Setup</h4>
+                <p>Everything you need is right here: a strong bag carrier, reliable transport, and smart game data. Less gear to manage means more focus on hitting that sweet spot.</p>
+            </div>
+            
+            <div class="comfort-text">
+                <h4>Enjoy the Scenery</h4>
+                <p>Unlike being stuck in a bulky cart, the Breeze gives you an open, relaxed feel, letting you take in the views and the fresh air. It's the most enjoyable way to travel the fairway.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="section" style="background-color: var(--smooth-green); color: white;">
+        <h2>Ready to Breeze Through Your Next Round?</h2>
+        <p>Spaces for the next batch are filling up fast! Don't miss out on changing the way you golf. Get your details to us and we'll keep you in the loop!</p>
+        <form style="max-width: 450px; margin: 30px auto;">
+            <input type="email" placeholder="Pop Your Best Email Here!" required 
+                   style="padding: 15px; width: 60%; margin-right: 15px; border: none; border-radius: 8px; font-size: 1.1em;">
+            <input type="submit" value="Sign Me Up!" class="cta-button" 
+                   style="width: 30%; margin: 0; padding: 15px 10px; cursor: pointer; border: none; background-color: var(--deep-teal-accent); color: white; font-weight: normal;">
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2025 The Fairway Breeze. | 
+        <a href="#">FAQs</a> | 
+        <a href="#">Shipping Details</a> |
+        <a href="#">Get in Touch</a>
+    </footer>
+
+</body>
+</html>
